@@ -1,0 +1,7 @@
+{
+  "name": "INAM AI",
+  "description": "Professional AI-powered video and photo editor with background removal, enhancements, timeline editing, templates, and creative filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
